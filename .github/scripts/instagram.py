@@ -114,7 +114,16 @@ def post(path):
         container = call("POST", f"{uid}/media", media_type="CAROUSEL",
                          children=",".join(children), caption=caption)["id"]
     wait_ready(container)
-    media_id = call("POST", f"{uid}/media_publish", creation_id=container)["id"]
+    # 인스타가 '아직 준비 안 됨(2207027)'을 주면 잠시 기다렸다 다시 게시
+    for attempt in range(6):
+        try:
+            media_id = call("POST", f"{uid}/media_publish", creation_id=container)["id"]
+            break
+        except SystemExit as e:
+            if "2207027" not in str(e) or attempt == 5:
+                raise
+            print(f"아직 준비 중이라 20초 후 다시 게시 ({attempt + 1}/5)")
+            time.sleep(20)
     link = call("GET", media_id, fields="permalink").get("permalink", "")
     print(f"@{account['username']} 게시 완료: {link}")
 
