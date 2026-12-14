@@ -84,7 +84,7 @@ def before_after(before, after):
 
 
 def quote_card(lines=("방문 실측 · 견적 무료", "원단 샘플 들고 직접 찾아가요", "서울 · 경기 · 인천 전 지역"),
-               title="견적이 궁금하다면?", event=None):
+               title="견적이 궁금하다면?", event="이번 달 예약 시 10% 할인"):
     """마지막 장: 견적 문의 안내 카드. event 문구가 있으면 강조 띠로 넣는다."""
     im = Image.new("RGB", (W, H), (246, 241, 234))
     d = ImageDraw.Draw(im)
