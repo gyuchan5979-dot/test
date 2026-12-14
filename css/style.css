@@ -406,6 +406,50 @@ h1, h2, h3, h4, p { word-break: keep-all; }
 .js .reveal.is-in { opacity: 1; transform: none; }
 .js .reveal.d1 { transition-delay: .1s; }
 .js .reveal.d2 { transition-delay: .2s; }
+
+/* ===== 사례 상세: 고민→해결 · 비포애프터 · FAQ · 견적 박스 · 비슷한 사례 ===== */
+.need-solve { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 32px 0; }
+.need-solve > div { padding: 24px 26px; border: 1px solid var(--color-line); background: var(--color-white); }
+.need-solve > div + div { background: var(--color-sand); border-color: var(--color-sand); }
+.need-solve span { display: block; font-size: 13px; letter-spacing: .04em; color: var(--color-stone); font-weight: 600; margin-bottom: 8px; }
+.need-solve p { margin: 0; font-size: 16px; line-height: 1.75; color: var(--color-ink); }
+.ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 32px 0 40px; }
+.ba-grid figure { position: relative; margin: 0; }
+.ba-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.ba-label { position: absolute; top: 14px; left: 14px; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: .06em; background: var(--color-ink); color: var(--color-white); }
+.ba-label.is-after { background: var(--color-white); color: var(--color-ink); }
+.case-faq details { border-bottom: 1px solid var(--color-line); padding: 18px 0; }
+.case-faq summary { cursor: pointer; font-weight: 600; color: var(--color-ink); list-style: none; }
+.case-faq summary::-webkit-details-marker { display: none; }
+.case-faq summary::before { content: "Q. "; color: var(--color-stone); }
+.case-faq details p { margin: 12px 0 0; color: var(--color-text); }
+.quote-box { margin: 48px 0 0; padding: 40px 36px; background: var(--color-ink); color: #EDE9E2; text-align: center; }
+.prose .quote-box h3, .quote-box h3 { color: var(--color-white); font-size: 26px; margin: 14px 0 10px; }
+.prose .quote-box p, .quote-box p { color: #D9D4CB; margin: 0 0 24px; }
+.prose .quote-box strong, .quote-box strong { color: var(--color-white); }
+.quote-event { display: inline-block; padding: 6px 16px; border-radius: 999px; background: var(--color-stone); color: var(--color-white); font-size: 14px; font-weight: 600; }
+.quote-steps { list-style: none; padding: 0; margin: 0 0 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.quote-steps li { padding: 16px 10px; border: 1px solid rgba(255,255,255,.18); font-size: 15px; line-height: 1.5; }
+.quote-steps b { display: block; font-size: 20px; color: var(--color-white); margin-bottom: 4px; }
+.quote-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 18px; }
+.prose .quote-btns a, .quote-btns a { padding: 14px 22px; border: 1px solid rgba(255,255,255,.4); color: var(--color-white); font-weight: 600; text-decoration: none; }
+.prose .quote-btns a.btn-kakao, .quote-btns a.btn-kakao { background: var(--color-kakao); border-color: var(--color-kakao); color: #191600; }
+.quote-box small { display: block; color: #A9A397; font-size: 13px; }
+.prose .quote-box small a, .quote-box small a { color: #D9D4CB; }
+.related-cases { margin-top: 72px; }
+.related-cases h2 { font-size: 22px; margin-bottom: 20px; }
+.related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.related-grid a { text-decoration: none; color: var(--color-ink); }
+.related-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; margin-bottom: 10px; }
+.related-grid span { display: block; font-size: 13px; color: var(--color-muted); margin-bottom: 4px; }
+.related-grid strong { font-size: 15px; line-height: 1.5; font-weight: 600; }
+@media (max-width: 700px) {
+    .need-solve, .ba-grid { grid-template-columns: 1fr; }
+    .quote-box { padding: 32px 20px; }
+    .quote-steps { grid-template-columns: 1fr; }
+    .related-grid { grid-template-columns: 1fr; }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .js .reveal { opacity: 1; transform: none; transition: none; }
     .hero-slide img { transition: none; transform: none; }

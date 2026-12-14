@@ -9,12 +9,28 @@ STORIES = {
         about="커튼이 없던 거실 창에 그레이 겉커튼과 화이트 쉬폰을 이중 레일로 시공했습니다. 시공 전후 사진을 나란히 보면 같은 창이 얼마나 달라지는지 확인할 수 있어요.",
         point=["그레이 겉커튼으로 밝은 바닥 · 가구와 대비되는 차분한 톤", "쉬폰을 함께 걸어 낮에도 시선은 가리고 빛은 들이게", "창 양옆 벽까지 넉넉하게 덮는 폭"]),
     "70": dict(
+        need="여러 사람이 함께 쓰는 사무실이라, 깔끔하면서도 안전한 블라인드가 필요했어요.",
+        solve="겉보기엔 일반 롤스크린 그대로, 원단만 방염 처리된 제품으로 두 장 나눠 시공했습니다.",
+        faq=[("방염 롤스크린은 일반 롤스크린과 모양이 다른가요?", "아니요, 겉모습과 작동 방식은 같아요. 원단만 방염 처리된 제품입니다."),
+             ("사무실도 방염 원단이 꼭 필요한가요?", "건물 용도와 규모에 따라 달라요. 건물 관리 쪽에 먼저 확인해 보시고, 실측 때 함께 상담해 드려요."),
+             ("롤스크린은 관리가 어렵지 않나요?", "원단이 평평해서 먼지떨이로 가볍게 털어 주시면 됩니다.")],
         about="서울 강서구의 한 사무실에 롤스크린을 시공했습니다. 깔끔한 일반 롤스크린 형태에 원단은 방염 처리된 원단으로 골라, 여러 사람이 함께 쓰는 사무 공간에서도 안심하고 쓰실 수 있게 했어요. 큰 창은 두 장으로 나눠 필요한 쪽만 따로 올리고 내릴 수 있습니다.",
         point=["군더더기 없는 일반 롤스크린으로 깔끔한 사무실", "방염 처리 원단으로 사무 공간도 안심", "큰 창은 두 장으로 나눠 따로 조절"]),
     "69": dict(
+        need="길게 이어진 통유리 연창이라 바깥 건물과 시선이 그대로 마주 보는 사무공간이었어요.",
+        solve="연창을 7장으로 나눠 자리마다 따로 조절되게 하고, 색은 칙칙하지 않은 아이보리 콤비로 맞췄습니다.",
+        ba=(5, 2),
+        faq=[("사무실 통창은 몇 장으로 나눠야 하나요?", "창틀(샤시) 선과 책상 위치를 보고 정해요. 자리마다 따로 조절할 수 있게 나누는 게 보통 편합니다."),
+             ("사무실 콤비는 무슨 색이 무난한가요?", "천장 · 벽이 흰색이면 아이보리나 화이트가 밝고 깔끔해요."),
+             ("콤비는 관리가 어렵지 않나요?", "먼지떨이나 마른 천으로 가볍게 털어 주면 돼요. 원단이 가벼워 올리고 내리기도 편합니다.")],
         about="서울 영등포 이앤씨 드림타워의 한 사무공간에 콤비블라인드를 시공했습니다. 창이 길게 이어진 연창이라 한 장으로 크게 달지 않고 총 7장으로 나눠, 필요한 자리만 따로 올리고 내릴 수 있게 했어요. 색상은 아이보리로 골라 사무실이 너무 칙칙해 보이지 않고 밝고 깨끗한 분위기가 나도록 도와드렸습니다.",
         point=["이어진 연창을 7장으로 나눠 자리마다 따로 조절", "아이보리 색상으로 칙칙하지 않고 밝은 사무실", "콤비 줄무늬로 채광과 바깥 시선을 함께 조절"]),
     "68": dict(
+        need="창가에 바 테이블을 두고 카페처럼 쓰는 공간인데, 창이 전부 이어진 연창이었어요.",
+        solve="한 장으로 크게 달지 않고 샤시 기준 4장으로 나눠, 밝은 화이트 우드블라인드로 시공했습니다.",
+        faq=[("연창은 꼭 나눠서 달아야 하나요?", "꼭은 아니지만, 샤시 선에 맞춰 나누면 창마다 따로 조절할 수 있고 한 장이 가벼워져 오래 쓰기 좋아요."),
+             ("화이트 우드는 때가 잘 타지 않나요?", "슬랫이 매끈해서 마른 천이나 먼지떨이로 가볍게 닦아 주면 됩니다."),
+             ("고층이라 햇빛이 강한데 우드로 충분할까요?", "슬랫 각도로 빛을 꽤 많이 줄일 수 있어요. 완전히 어둡게 해야 하는 방이라면 암막 제품을 함께 상담해 드려요.")],
         about="서울 영등포 대우트럼프월드의 한 세대를 시공했습니다. 창가에 바 테이블을 두고 카페처럼 쓰시는 공간이라, 밝고 깔끔한 화이트 우드블라인드로 분위기를 맞췄어요. 창이 전부 이어진 연창이어서 한 장으로 크게 달지 않고 샤시 기준으로 총 4장으로 나눠, 창마다 높이를 따로 조절하고 원하는 곳만 열어 둘 수 있게 했습니다.",
         point=["바 테이블 카페형 창가에 어울리는 화이트 우드", "연창을 샤시 기준 4장으로 나눠 창마다 따로 조절", "슬랫 각도로 햇빛은 줄이고 전망은 살리게"]),
     "67": dict(
@@ -236,6 +252,33 @@ def build():
         next_c = CASES[i + 1] if i < len(CASES) - 1 else None
         prod = next((p for p in PRODUCTS if p["name"].startswith(c["tag"].split()[0])), None)
         points = "\n".join(f"<li>{x}</li>" for x in s["point"])
+        need_html = ""
+        if s.get("need") and s.get("solve"):
+            need_html = (f'            <div class="need-solve">\n'
+                         f'                <div><span>고객님 고민</span><p>{s["need"]}</p></div>\n'
+                         f'                <div><span>결앤빛 제안</span><p>{s["solve"]}</p></div>\n'
+                         f'            </div>\n')
+        ba_html = ""
+        if s.get("ba"):
+            b, a = s["ba"]
+            ba_html = (f'            <div class="ba-grid">\n'
+                       f'                <figure><span class="ba-label">BEFORE</span><img src="{photo_src(c["id"], b)}" alt="{c["loc"] if c.get("loc") else c["place"]} 시공 전" loading="lazy"></figure>\n'
+                       f'                <figure><span class="ba-label is-after">AFTER</span><img src="{photo_src(c["id"], a)}" alt="{c["loc"] if c.get("loc") else c["place"]} {c["tag"]} 시공 후" loading="lazy"></figure>\n'
+                       f'            </div>\n')
+        faq_html = ""
+        if s.get("faq"):
+            faq_html = '            <h3>자주 묻는 질문</h3>\n            <div class="case-faq">\n' + "\n".join(
+                f'                <details><summary>{q}</summary><p>{a}</p></details>' for q, a in s["faq"]) + "\n            </div>\n"
+        def _score(o):
+            sc = 0
+            if o.get("area") and o.get("area") == c.get("area"): sc += 3
+            if o["tag"].split()[-1] == c["tag"].split()[-1]: sc += 2
+            if set(o["cat"].split()) & set(c["cat"].split()): sc += 1
+            return sc
+        rel = sorted((o for o in CASES if o["id"] != c["id"]), key=lambda o: (-_score(o), -int(o["id"])))[:3]
+        rel_html = "\n".join(
+            f'                <a href="case-{o["id"]}.html"><img src="images/cases/case-{o["id"]}.jpg" alt="{o["title"]}" loading="lazy"><span>{o.get("loc") or o["place"]}</span><strong>{o["title"]}</strong></a>'
+            for o in rel)
         figs = "\n".join(
             f'<figure><img src="{photo_src(c["id"], k)}" alt="{c["place"]} {c["tag"]} {cap}" loading="lazy"><figcaption>{cap}</figcaption></figure>'
             for k, cap in enumerate(c["photos"]))
@@ -270,7 +313,7 @@ def build():
         <article class="prose">
             <h2>시공 내용</h2>
             <p>{s["about"]}</p>
-
+{need_html}{ba_html}
             <div class="case-photos{" is-single" if len(c["photos"]) == 1 else ""}">
 {textwrap.indent(figs, "                ")}
             </div>
@@ -280,12 +323,31 @@ def build():
 {textwrap.indent(points, "                ")}
             </ul>
 
-            <div class="note-box">
-                <strong>비슷한 공간이라면</strong>
-                이 사례 번호(case-{c["id"]})를 알려주시면 같은 구성으로 상담해 드려요.
-                {prod_link}<a href="inquiry.html">무료 방문 견적 신청</a>
+{faq_html}
+            <div class="quote-box">
+                <span class="quote-event">이번 달 예약 시 10% 할인</span>
+                <h3>우리 집도 이렇게 될까요?</h3>
+                <p>이 사례 번호 <strong>case-{c["id"]}</strong>를 알려주시면 같은 구성으로 바로 견적을 드려요.</p>
+                <ul class="quote-steps">
+                    <li><b>1</b>창 사진 · 대략 사이즈 보내기</li>
+                    <li><b>2</b>샘플 들고 무료 방문 실측</li>
+                    <li><b>3</b>맞춤 제작 후 직접 시공</li>
+                </ul>
+                <div class="quote-btns">
+                    <a href="{KAKAO}" class="btn-kakao" data-link="kakao" target="_blank" rel="noopener">카카오톡 상담</a>
+                    <a href="tel:{PHONE}" data-link="phone">{PHONE}</a>
+                    <a href="inquiry.html">견적 신청서</a>
+                </div>
+                <small>{prod_link}방문 실측 · 견적은 무료이며, 할인 조건은 상담 때 안내해 드려요.</small>
             </div>
         </article>
+
+        <section class="related-cases" aria-label="비슷한 시공사례">
+            <h2>비슷한 시공사례</h2>
+            <div class="related-grid">
+{rel_html}
+            </div>
+        </section>
 
         <nav class="pager" aria-label="다른 사례">
             {pager}
@@ -303,6 +365,9 @@ def build():
             "publisher": {"@type": "Organization", "name": BRAND},
             "about": {"@type": "Service", "serviceType": c["tag"] + " 시공"}
         }]
+        if s.get("faq"):
+            ld.append({"@context": "https://schema.org", "@type": "FAQPage",
+                       "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s["faq"]]})
         tag0 = c["tag"].split()[0]
         if c.get("loc"):
             parts = c["loc"].split()
