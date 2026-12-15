@@ -18,12 +18,19 @@ MED = os.path.join(D, "fonts", "Pretendard-Medium.otf")
 PHONE = "010-8353-5979"
 
 
+def set_size(w, h):
+    """슬라이드 크기 변경. 세로 사진 현장은 set_size(1080, 1350) (4:5)."""
+    global W, H
+    W, H = w, h
+
+
 def _f(path, size):
     return ImageFont.truetype(path, size)
 
 
-def _fit(im, w=W, h=H):
+def _fit(im, w=None, h=None):
     """가운데 기준으로 잘라 w x h 로 맞춘다."""
+    w = w or W; h = h or H
     r = w / h
     if im.width / im.height > r:
         nw = round(im.height * r); x = (im.width - nw) // 2
@@ -89,7 +96,7 @@ def quote_card(lines=("방문 실측 · 견적 무료", "원단 샘플 들고 �
     im = Image.new("RGB", (W, H), (246, 241, 234))
     d = ImageDraw.Draw(im)
     fT, fL, fP, fS = _f(BOLD, 84), _f(MED, 46), _f(BOLD, 72), _f(MED, 36)
-    y = 150
+    y = 150 + max(0, (H - 1080) // 2)
     d.text(((W - _tw(d, title, fT)) // 2, y), title, font=fT, fill=(40, 36, 32)); y += 150
     if event:
         ew = _tw(d, event, fL)
